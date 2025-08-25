@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url("./Music-Player/img/pngtree-a-dark-room-with-blue-and-red-lights-lot-of-smoke-picture-image_16424309.jpg");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.middle{
+    width:400px;
+    border-radius: 10px;
+    padding: 25px 35px;
+    text-align: center;
+    background: radial-gradient(circle at 74.2% 50.9%, rgb(14, 72,222), rgb(3,22,65));
+}
+nav{
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+nav .title{
+    padding-top: 10px;
+}
+nav .circle{
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    color: blue;
+    border-radius: 50%;
+    line-height: 40px;
+    box-shadow: 0 5px 10px rgba(255, 26, 26, 0);
+}
+.song-img{
+    width: 200px;
+    border-radius: 50%;
+    border: 8px solid white;
+     box-shadow: 0 10px 60px rgba(255, 26, 26, 0.22);
+}
+.middle h4{
+    font-size: 20px;
+    color: white;
+
+    margin-top: 10px;
+}
+.middle p{
+    font-size: 14px;
+    color: white;
+    margin-top: 10px;
+}
+#progress{
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin: 40px 0;
+}
+#progress::-webkit-slider-thumb{
+     -webkit-appearance: none;
+     width: 30px;
+     height: 30px;
+     border: 8px solid #fff;
+     background-color: blue;
+     border-radius: 50%;
+      box-shadow: 0 5px 5px rgba(255, 26, 26, 0.22);
+}
+.controls{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.controls div{
+    width: 50px;
+    height: 50px;
+    margin: 20px;
+    color: blue;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.controls div:nth-child(2){
+    transform: scale(1.4);
+}

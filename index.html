@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link href="./style.css" rel="stylesheet">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512‑iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+    
+  <div class="container">
+    <div class="middle">
+        <nav>
+            <div class="circle">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="title">
+                <h4>Now Playing</h4>
+            </div>
+            <div class="circle">
+                <i class="fa-solid fa-plus"></i>
+            </div>
+            
+        </nav>
+        <img src="./Music-Player/img/music-note-illustration-melody-symbol-musical-design-icon-and-abstract-sound-treble-art-song-tune-element-composition-isolated-white-and-black-graphic-sign-silhouette-classica.jpg" alt="music-img" class="song-img">
+            <h4>Chill With Me </h4>
+            <p>Fs. TubeBackr</p>
+            <audio src="./Music-Player/audio/silent-evening-calm-piano-335749.mp3" id="song"></audio>
+            <input type="range" value="0" id="progress">
+         <div class="controls">
+          <div>
+            <i class="fa-solid fa-backward"></i>
+          </div>
+          <div id="play-pause">
+            <i class="fa-solid fa-play"></i>
+          </div>
+          <div>
+            <i class="fa-solid fa-forward" id="action"></i>
+          </div>
+         </div>   
+    </div>
+ </div>
+ <script src="./script.js"></script>
+</body>
+
+</html>
